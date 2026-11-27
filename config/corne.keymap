@@ -118,7 +118,7 @@
             //                    | GUI |     | SPC |   | ENT |     | ALT |
 
             bindings = <
-&kp ESCAPE  &kp N1   &kp N2       &kp N3     &kp N4   &kp N5    &kp N6    &kp N7    &kp N8  &kp N9     &kp N0  &trans
+&kp ESCAPE  &kp N1   &kp N2       &kp N3     &kp N4   &kp N5    &kp N6    &kp N7    &kp N8  &kp N9     &kp N0  &kp DELETE
 &quickterm  &alfred  &snippits    &raycast   &kp F2   &kp F4    &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &trans  &trans
 &trans      &none    &screenshot  &shortcat  &kp F12  &tmux     &trans    &trans    &trans  &trans     &trans  &trans
                                   &trans     &trans   &trans    &trans    &trans    &trans
@@ -127,9 +127,9 @@
 
         excel_window {
             bindings = <
-&trans  &trans  &trans  &trans            &trans            &trans    &trans          &trans          &trans        &trans           &trans  &trans
-&trans  &none   &none   &kp LEFT_SHIFT    &kp LEFT_COMMAND  &none     &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT_ARROW  &trans  &trans
-&trans  &trans  &trans  &kp LC(LEFT_ALT)  &trans            &trans    &trans          &trans          &trans        &trans           &trans  &trans
+&trans  &kp F1  &kp F2  &kp F3            &kp F4            &kp F5    &kp F6          &kp F7          &kp F8        &kp F9           &kp F10  &trans
+&trans  &none   &none   &kp LEFT_SHIFT    &kp LEFT_COMMAND  &none     &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT_ARROW  &trans   &trans
+&trans  &trans  &trans  &kp LC(LEFT_ALT)  &trans            &trans    &trans          &trans          &trans        &trans           &trans   &trans
                         &trans            &trans            &trans    &trans          &trans          &trans
             >;
         };
